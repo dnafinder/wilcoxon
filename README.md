@@ -85,6 +85,8 @@ wilcoxon(X1, X2);
 % Alpha = 0.01, with plots, no printed output
 stats = wilcoxon(X1, X2, 'Alpha', 0.01, 'Plot', true, 'Display', false);
 ```
+![](https://github.com/dnafinder/wilcoxon/blob/master/wilcoxon.jpg)
+
 ## Citation
 
 If you use this function in a scientific publication, please cite it as:
